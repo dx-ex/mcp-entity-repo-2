@@ -1,0 +1,25 @@
+apiVersion: mcp.backstage.io/v1alpha1
+kind: MCPServer
+metadata:
+  name: aws-docs
+  title: AWS Documentation Search
+  description: Searches and retrieves AWS service documentation, API references, and best-practice guides. Useful for onboarding, architecture decisions, and troubleshooting AWS services.
+  tags:
+    - aws
+    - documentation
+    - search
+    - knowledge-base
+  annotations:
+    backstage.io/source-location: url:https://github.com/dx-ex/mcp-entity-repo-2
+  links:
+    - url: https://76ixppgr8i.us-east-1.awsapprunner.com/mcp
+      title: MCP Server Endpoint
+    - url: https://docs.aws.amazon.com
+      title: AWS Documentation Portal
+spec:
+  owner: group:team-beta
+  system: aws-mcp
+  lifecycle: production
+  transport:
+    type: streamable-http
+    endpoint: https://76ixppgr8i.us-east-1.awsapprunner.com/mcp
